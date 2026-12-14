@@ -2227,7 +2227,7 @@ function advance(target, ms) {
 
 // ---- The game being played: its positions, what is picked up, and who is playing.
 let positions = [chess.initial()], played = [], notation = [], repetitions = new Map(), legal = [], outcome = '';
-let selected = -1, pending = -1, computer = true, humanWhite = true, difficulty = 1, pieceSet = 0, movesOpen = false;
+let selected = -1, pending = -1, computer = true, humanWhite = true, difficulty = 0, pieceSet = 0, movesOpen = false;
 let thinking = false, generation = 0, replyIn = -1, answer = null, endIn = -1, loaded = false, trouble = '';
 const position = () => positions[positions.length - 1];
 const checked = () => chess.check(position(), position().white);
@@ -2355,7 +2355,7 @@ function restore() {
   }
   positions = line; played = moves; notation = names; repetitions = seen;
   computer = data.computer !== false; humanWhite = data.humanWhite !== false;
-  difficulty = THREE.MathUtils.clamp(Math.floor(Number(data.difficulty ?? 1)) || 0, 0, 2);
+  difficulty = THREE.MathUtils.clamp(Math.floor(Number(data.difficulty ?? 0)) || 0, 0, 2);
   pieceSet = THREE.MathUtils.clamp(Math.floor(Number(data.pieceSet)) || 0, 0, 3);
   movesOpen = data.movesOpen === true;
 }
@@ -2786,7 +2786,7 @@ function openDialog(name) {
   dialog = name;
   if (name === 'newgame') {
     dialogRow = 0;
-    choices = [computer ? 0 : 1, difficulty, humanWhite ? 0 : 1];
+    choices = [0, 0, 0];                               // every new match starts on: against the computer, Casual, as White
     $('newgame-note').textContent = canUndo() ? 'Starting a new match replaces the saved game.' : 'Choose your opponent and settle in.';
   } else promotionAt = 0;
   drawDialog();

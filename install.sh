@@ -25,6 +25,7 @@ Comment=Chess against the computer or a friend
 Exec=$HOME/.local/bin/mate
 Icon=$here/icon.svg
 Categories=Game;BoardGame;
+Keywords=chess;game;checkmate;board;strategy;king;
 Terminal=false
 StartupNotify=true
 ENTRY
