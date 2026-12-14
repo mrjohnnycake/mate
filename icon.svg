@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Mate</title>
+  <desc>A toppled chess king lying on its side on a floor bar, in warm orange with a red collar and cross, each piece with a hard shadow, on a transparent background.</desc>
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ff9e64"/>
+      <stop offset="1" stop-color="#e0af68"/>
+    </linearGradient>
+  </defs>
+  <!-- The floor the king has fallen on. -->
+  <rect x="28" y="420" width="456" height="28" rx="14" fill="#0e0f17" transform="translate(0 8)"/>
+  <rect x="28" y="420" width="456" height="28" rx="14" fill="#f7768e"/>
+  <!-- One hard shadow for the whole fallen king, then the king. -->
+  <g transform="translate(0 8)"><g transform="translate(-8 34) rotate(-100 256 264)" fill="#0e0f17">
+    <rect x="104" y="420" width="304" height="52" rx="22"/>
+    <rect x="134" y="384" width="244" height="40" rx="20"/>
+    <path d="M200 252H312L344 392H168Z"/>
+    <path d="M176 140H336Q358 140 352 162L334 236H178L160 162Q154 140 176 140Z"/>
+    <rect x="150" y="224" width="212" height="40" rx="20"/>
+    <path d="M240 60Q240 48 252 48H260Q272 48 272 60V76H296Q308 76 308 88V96Q308 108 296 108H272V140H240V108H216Q204 108 204 96V88Q204 76 216 76H240Z"/>
+  </g></g>
+  <g transform="translate(-8 34) rotate(-100 256 264)">
+    <rect x="104" y="420" width="304" height="52" rx="22" fill="url(#body)"/>
+    <rect x="134" y="384" width="244" height="40" rx="20" fill="url(#body)"/>
+    <path d="M200 252H312L344 392H168Z" fill="url(#body)"/>
+    <path d="M176 140H336Q358 140 352 162L334 236H178L160 162Q154 140 176 140Z" fill="url(#body)"/>
+    <rect x="150" y="224" width="212" height="40" rx="20" fill="#f7768e"/>
+    <path d="M240 60Q240 48 252 48H260Q272 48 272 60V76H296Q308 76 308 88V96Q308 108 296 108H272V140H240V108H216Q204 108 204 96V88Q204 76 216 76H240Z" fill="#f7768e"/>
+  </g>
+</svg>
